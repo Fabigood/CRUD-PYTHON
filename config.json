@@ -1,0 +1,9 @@
+{
+  "sql_server": {
+    "server": "FABIO",
+    "database": "DB_Catequesis",
+    "user": "sasuperadmin",
+    "password": "UDLA",
+    "driver": "ODBC Driver 17 for SQL Server"
+  }
+}
